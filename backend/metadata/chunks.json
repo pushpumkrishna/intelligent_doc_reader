@@ -1,0 +1,152 @@
+[
+    {
+        "id": 0,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Essentials of Generative AI\n\nAdvanced GenAI Tools"
+    },
+    {
+        "id": 1,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Quick Recap\n•\nGenAI models go beyond text; they also create and \nanalyze images, graphs, and audio. This versatility \nallows the models to play a significant role in \nvarious creative tasks such as drafting an email, \nwriting code, and more.\n•\nThere are several techniques to refine how we ask \nAI to do tasks, including zero-shot, few-shot, chain-\nof-thought, self-consistency, and tree-of-thought \nprompting. Each method has its way of guiding the \nAI to understand and respond to our requests."
+    },
+    {
+        "id": 2,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Engage and Think\nConsider the last time you contacted a customer \nservice line for help. You dialed in and were \nimmediately greeted by an IVR system, directing you to \npress various buttons to navigate the menu. As you \nmeticulously pressed the requested numbers, you \nexperienced the frustration of finding the right \ncombination to reach a real conversation.\nImagine replacing this process with a smart AI \nassistant. What features should a smart AI assistant"
+    },
+    {
+        "id": 3,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "have to provide quick, accurate solutions?"
+    },
+    {
+        "id": 4,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Learning Objectives\nBy the end of this lesson, you will be able to:\nApply various GenAI tools to determine their potential applications in \ndifferent business domains\nEvaluate the benefits and limitations of utilizing GenAI tools like \nGemini and Sora for various tasks, such as developing marketing \nstrategies and enhancing content creation processes\nGain practical skills in utilizing GenAI tools such as Descript and \nClaude to create engaging video content and write blog posts"
+    },
+    {
+        "id": 5,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Impact of Gen AI on Various Business Domains\n\nGenAI impacts various business domains, including:\nImpact of Gen AI\n2\nWorkflow automation\n3\n4\n5\n6\n1\nSales and marketing\nProduct research and \ndevelopment\nSoftware engineering\nData analytics\nCustomer service \noperations\n\nGenerative AI tools make it easy to automate tedious and repetitive tasks, such as autogenerating CRM \nsupport tickets from emails and automating email campaigns and data entry.\nWorkflow Automation\nHere are a few popular tools:"
+    },
+    {
+        "id": 6,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Demo: \nDuration:\nminutes\nSetting Up a Zapier Account and Creating a Zap\nIn this demo, we will guide you through setting up a Zapier account and creating your first Zap to \nstreamline and automate your marketing workflows, enhancing efficiency and productivity.\n15\nNote: Please download the demo documents from the LMS Reference Material Section for a \ndetailed explanation."
+    },
+    {
+        "id": 7,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Generative AI tools have enhanced sales and marketing efforts through personalized content \ngeneration, data-driven insights, and engaging customer interactions.\nSales and Marketing\nHere are a few popular tools:"
+    },
+    {
+        "id": 8,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Demo: \nDuration:\nminutes\nCreating a Video Using AI\nIn this demonstration, we will showcase how to utilize InVideo to craft dynamic and engaging video \ncontent tailored to specific preferences and settings, enhancing audience engagement and impact in \nyour marketing initiatives.\n20\nNote: Please download the demo documents from the LMS Reference Material Section for a \ndetailed explanation."
+    },
+    {
+        "id": 9,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Generative AI tools have streamlined software engineering by automating coding tasks, improving code \ncomprehension, and fostering efficient developer collaboration.\nSoftware Engineering\nHere are a few popular tools:\nAmazon \nCodeWhisperer"
+    },
+    {
+        "id": 10,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Demo: \nDuration:\nminutes\nDesigning User Interfaces with Generative AI\nIn this demo, we aim to demonstrate the creation of an engaging e-commerce product page through \nintuitive user interface design using Uizard, a generative AI platform. By leveraging Uizard's capabilities, \nyou'll craft a visually appealing and user-friendly interface that enhances the shopping experience and \ndrives conversions for your e-commerce business.\n15"
+    },
+    {
+        "id": 11,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "15\nNote: Please download the demo documents from the LMS Reference Material Section for a \ndetailed explanation."
+    },
+    {
+        "id": 12,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Generative AI tools have revolutionized customer service operations by enabling personalized, real-time \nresponses, automating routine inquiries, and providing data-driven recommendations.\nCustomer Service and Operations\nHere are a few popular tools:"
+    },
+    {
+        "id": 13,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Demo: \nDuration:\nminutes\nTranscribing Audio Calls to Text\nIn this demo, we'll demonstrate how to generate a clean transcript using Otter.ai. By leveraging \nOtter.ai's transcription capabilities, we'll efficiently convert audio recordings into accurate text, \nenhancing the accessibility, searchability, and readability of the content for auditing purposes.\n20\nNote: Please download the demo documents from the LMS Reference Material Section for a \ndetailed explanation."
+    },
+    {
+        "id": 14,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Generative AI tools have transformed data analytics by automating data preparation, enabling natural \nlanguage querying, and generating insights from complex datasets.\nData Analytics\nHere are a few popular tools:\nData Squirrel"
+    },
+    {
+        "id": 15,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Demo: \nDuration:\nminutes\nData Integrity Using GenAI\nIn this demo, we aim to ensure the quality of data using Julius AI. By leveraging GenAI's capabilities, \nyou'll implement robust data validation, cleaning, and enhancement techniques. This enhances the \naccuracy, reliability, and usability of the data for informed decision-making and actionable insights.\n15\nNote: Please download the demo documents from the LMS Reference Material Section for a \ndetailed explanation."
+    },
+    {
+        "id": 16,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Generative AI tools have transformed product research and development by enabling rapid prototyping, \ndata-driven insights, and accelerated iteration.\nProduct Research and Development\nHere are a few popular tools:"
+    },
+    {
+        "id": 17,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Demo: \nDuration:\nminutes\nProduct Roadmap Using MIRO\nIn this demo, we will showcase how to build a comprehensive product roadmap using Miro AI. By \nharnessing Miro's AI capabilities, you'll efficiently organize, prioritize, and visualize key milestones, \nfeatures, and tasks. This empowers teams to collaborate effectively and drive product development \ninitiatives with clarity and alignment.\n15\nNote: Please download the demo documents from the LMS Reference Material Section for a"
+    },
+    {
+        "id": 18,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "detailed explanation."
+    },
+    {
+        "id": 19,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Popular GenAI Tools in Demand\n\n•\nGemini Ultra: The most powerful variant, excelling \non benchmarks and able to handle various data \nformats (text, code, images, and more)\n•\nGemini Pro: A good balance between capability and \nresource usage, suited for a wide range of tasks\n•\nGemini Nano: The most efficient version, designed \nfor tasks that can be run on devices directly\nGemini is a family of large language models (LLMs) developed by Google AI. There are three\nmain versions, which are: \nGemini"
+    },
+    {
+        "id": 20,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Demo: \nDuration:\nminutes\nMarketing Strategy Using Gemini\nIn this demo, we'll explore how Gemini can elevate your marketing initiatives.\n10\nNote: Please download the demo documents from the LMS Reference Material Section for a \ndetailed explanation.\n\nDescript can write, record, transcribe, edit, collaborate, and share your videos and podcasts.\nDescript"
+    },
+    {
+        "id": 21,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Demo: \nDuration:\nminutes\nCreating a Video Using Descript\nIn this demo, we'll guide you through the steps of creating a compelling video using Descript, from \nscriptwriting to final export.\n15\nNote: Please download the demo documents from the LMS Reference Material Section for a \ndetailed explanation.\n\nClaude is an AI assistant created by Anthropic to engage in conversation and assist in various tasks such \nas text generation, text classification, sentiment analysis, and much more.\nClaude"
+    },
+    {
+        "id": 22,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Demo: \nDuration:\nminutes\nCreating a Blog Post Using Claude\nIn this demo, we'll guide you through the steps of creating a blog post using Claude. This demo will \nprovide valuable insights into the possibilities of using Claude in real-world scenarios.\n10\nNote: Please download the demo documents from the LMS Reference Material Section for a \ndetailed explanation."
+    },
+    {
+        "id": 23,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Note: Sora has not been released to the public yet.\nSora is an AI model that can create realistic and imaginative videos from text instructions.\nSora\n\nDemo: \nDuration:\nminutes\nExploring Sora: Benefits and Limitations\nIn this demonstration, we’ll visit the Sora website, to understand its unique features, benefits, and \npotential limitations.\n10"
+    },
+    {
+        "id": 24,
+        "source": "Advanced_GenAI_Tools.pdf",
+        "file_type": ".pdf",
+        "text": "Key Takeaways\nGenerative AI is utilized across diverse business sectors to boost \nproductivity and foster creativity.\nPopular GenAI tools, including Gemini and Descript, are readily \naccessible on the market, each tailored to specific use cases.\n\nQ&A"
+    }
+]
