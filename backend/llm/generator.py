@@ -8,14 +8,12 @@ sends them to Ollama, and returns the generated answer.
 """
 
 import logging
+from enum import Enum
 
 from ollama import chat
-
-from config import MODEL_NAME, TEMPERATURE
 from backend.utils.logger import setup_logger
 from .prompts import SYSTEM_PROMPT
-from query_router import QueryType
-
+from ..utils.constants import MODEL_NAME, TEMPERATURE
 
 # ==========================================================
 # Logger
@@ -28,6 +26,11 @@ logger = logging.getLogger(__name__)
 # ==========================================================
 # Prompt Builder
 # ==========================================================
+
+class QueryType(Enum):
+    DOCUMENT = "document"
+    MEMORY = "memory"
+    CHAT = "chat"
 
 def build_prompt(
     question: str,

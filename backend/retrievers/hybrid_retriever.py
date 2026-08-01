@@ -9,8 +9,9 @@ Supports Multi-Query Retrieval.
 """
 
 import logging
+
+from backend.utils.constants import TOP_K, RRF_K, MAX_RERANK_CANDIDATES
 from backend.utils.logger import setup_logger
-from config import TOP_K, RRF_K, MAX_RERANK_CANDIDATES
 from .retriever import retrieve_faiss
 from .bm25_retriever import retrieve_bm25
 from .reranker import rerank

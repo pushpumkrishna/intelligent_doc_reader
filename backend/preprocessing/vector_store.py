@@ -17,7 +17,7 @@ def build_vector_store():
     # Load embedded chunks
     # ======================================================
 
-    with open(".\embedded_chunks.json", "r", encoding="utf-8") as file:
+    with open("./backend/metadata/embedded_chunks.json", "r", encoding="utf-8") as file:
         embedded_chunks = json.load(file)
 
     print(f"Loaded {len(embedded_chunks)} embedded chunks.")

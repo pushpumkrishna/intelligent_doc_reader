@@ -9,11 +9,10 @@ The BM25 index is built once when the module is imported.
 
 import json
 import logging
-
 import numpy as np
 from rank_bm25 import BM25Okapi
 
-from config import TOP_K
+from backend.utils.constants import TOP_K
 from backend.utils.logger import setup_logger
 
 # ==========================================================
@@ -27,7 +26,7 @@ logger = logging.getLogger(__name__)
 # Paths
 # ==========================================================
 
-EMBEDDED_CHUNKS_PATH = "embedded_chunks.json"
+EMBEDDED_CHUNKS_PATH = "./backend/metadata/embedded_chunks.json"
 
 # ==========================================================
 # Load Embedded Chunks

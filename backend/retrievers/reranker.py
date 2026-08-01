@@ -9,6 +9,11 @@ import logging
 from sentence_transformers import CrossEncoder
 
 from backend.utils.logger import setup_logger
+import os
+
+os.environ["CURL_CA_BUNDLE"] = ""
+os.environ["REQUESTS_CA_BUNDLE"] = ""
+
 
 setup_logger()
 logger = logging.getLogger(__name__)
@@ -16,7 +21,7 @@ logger = logging.getLogger(__name__)
 logger.info("Loading CrossEncoder model...")
 
 model = CrossEncoder(
-    "cross-encoder/ms-marco-MiniLM-L-6-v2"
+    "backend/models/ms-marco-MiniLM-L-6-v2", local_files_only=True
 )
 
 def rerank(

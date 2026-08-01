@@ -8,7 +8,7 @@ import logging
 
 from ollama import chat
 
-from config import MODEL_NAME
+from backend.utils.constants import MODEL_NAME
 from backend.utils.logger import setup_logger
 
 setup_logger()
