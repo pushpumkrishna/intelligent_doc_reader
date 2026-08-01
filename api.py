@@ -8,21 +8,19 @@ import logging
 import shutil
 from pathlib import Path
 from typing import Annotated, List
-
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
-
+from app import DocumentRetrievalPipeline, StreamingRetrievalPipeline
+from backend.ingestion.file_tracker import update_metadata
 from backend.utils.logger import setup_logger
-
 from backend.preprocessing.chunking import run_chunking
 from backend.preprocessing.embeddings import run_embeddings
 from backend.preprocessing.vector_store import build_vector_store
+import os
 
-from backend.ingestion import update_metadata
-
-from app import get_answer, stream_response
-
+os.environ["CURL_CA_BUNDLE"] = ""
+os.environ["REQUESTS_CA_BUNDLE"] = ""
 
 # ==========================================================
 # Logger
@@ -109,7 +107,7 @@ def chat(request: ChatRequest):
     logger.info("Received chat request")
     logger.info("Question: %s", request.question)
 
-    result = get_answer(request.question)
+    result = DocumentRetrievalPipeline().run_pipeline(request.question)
 
     logger.info("Chat request completed successfully.")
 
@@ -249,6 +247,6 @@ def stream(request: ChatRequest):
     logger.info("Question: %s", request.question)
 
     return StreamingResponse(
-        stream_response(request.question),
+        StreamingRetrievalPipeline().run_stream_pipeline(request.question),
         media_type="text/plain",
     )

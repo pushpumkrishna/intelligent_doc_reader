@@ -9,11 +9,11 @@ index and returns the most relevant chunks.
 
 import json
 import logging
-
 import faiss
 from sentence_transformers import SentenceTransformer
 
-from config import FAISS_DISTANCE_THRESHOLD
+from backend.preprocessing.vector_store import build_vector_store
+from backend.utils.constants import FAISS_DISTANCE_THRESHOLD
 from backend.utils.logger import setup_logger
 
 # ==========================================================
@@ -27,7 +27,7 @@ logger = logging.getLogger(__name__)
 # Paths
 # ==========================================================
 
-EMBEDDED_CHUNKS_PATH = "embedded_chunks.json"
+EMBEDDED_CHUNKS_PATH = "./backend/metadata/embedded_chunks.json"
 FAISS_INDEX_PATH = "faiss_index.bin"
 
 # ==========================================================
@@ -41,15 +41,13 @@ logger.info("Loading SentenceTransformer model...")
 # )
 
 model = SentenceTransformer(
-    "./models/all-MiniLM-L6-v2/",
+    "./backend/models/all-MiniLM-L6-v2/",
     local_files_only=True,
 )
-print("done")
 
 # model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
-model.save_pretrained("./models/all-MiniLM-L6-v2")
+# model.save_pretrained("./models/all-MiniLM-L6-v2")
 
-print("done")
 # ==========================================================
 # Load Embedded Chunks
 # ==========================================================
@@ -66,6 +64,8 @@ with open(
 # ==========================================================
 # Load FAISS Index
 # ==========================================================
+
+build_vector_store()
 
 logger.info("Loading FAISS index...")
 
